@@ -1,17 +1,24 @@
 # Eizora Game Studio
 
-A free-first, browser-based 2D game creation environment by Eizora Labs.
+A browser-based workspace for creating, testing, and exporting 2D games.
 
-**Build worlds. Make games.**
+## Current foundation
 
-## Current stage — Pre-alpha foundation
+- Dark Eizora editor interface
+- Scene hierarchy with selectable game objects
+- Live transform and appearance controls
+- Starter platformer scene
+- Editor preview state
 
-- Dark, multi-panel editor shell
-- Scene canvas with selectable objects
-- Object hierarchy and inspector
-- Editable object position and color
-- Play/pause scene preview
-- Animation timeline foundation
+## Roadmap
+
+1. Scene and object editing
+2. Asset import and sprite management
+3. Phaser-powered playable runtime
+4. Player movement, physics, and collisions
+5. Visual event / logic system
+6. Animation timeline
+7. Export playable HTML5 games
 
 ## Development
 
@@ -20,6 +27,4 @@ npm install
 npm run dev
 ```
 
-## Product direction
-
-The goal is a real 2D game-making tool: scene editing, sprites and assets, reusable behaviours, visual game logic, animation, a playable runtime, and HTML5 export. Features will be added in working, testable stages. No paid APIs or mandatory accounts are part of the foundation.
+Built with Next.js, React, TypeScript, and Phaser.
